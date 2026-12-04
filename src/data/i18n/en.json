@@ -1,0 +1,167 @@
+{
+  "locale": "en",
+  "htmlLang": "en",
+  "meta": {
+    "home": {
+      "title": "Andi Santoso, Ship Welder",
+      "description": "Personal portfolio of Andi Santoso, a ship welder. Work samples on hull, marine structural steel, and pipe; certifications; safety; contact. Indonesian and English."
+    },
+    "about": {
+      "title": "About",
+      "description": "About Andi Santoso, shipwright and certified welder: background, values, safety, process, and availability for shipyard and marine repair work."
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Work samples: hull plate renewal, marine pipe spool, bulkhead structural steel, hull block fit-up, and marine pipe flange welding. Sample data."
+    },
+    "project": {
+      "title": "Project",
+      "description": "Project detail: role, scope, material, welding process, and result."
+    },
+    "credentials": {
+      "title": "Credentials",
+      "description": "Certifications, welding processes, materials, positions, equipment, and safety. Sample data, replace with your verified credentials."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contact Andi Santoso, ship welder. Email, phone, location, availability. No form, no tracking. Sample data."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you requested does not exist."
+    }
+  },
+  "nav": {
+    "skipToContent": "Skip to content",
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "credentials": "Credentials",
+    "contact": "Contact",
+    "mainNavigation": "Main navigation",
+    "language": "Language",
+    "languageLabel": "Choose language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "toggleTheme": "Switch between light and dark theme",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "backToProjects": "Back to projects",
+    "viewProject": "View project",
+    "current": "Current page"
+  },
+  "common": {
+    "sampleBadge": "Sample data",
+    "readMore": "Read more",
+    "and": "and",
+    "year": "Year",
+    "role": "Role",
+    "scope": "Scope",
+    "material": "Material",
+    "process": "Welding process",
+    "positions": "Positions",
+    "location": "Location",
+    "processes": "Welding processes",
+    "materials": "Materials",
+    "equipment": "Equipment",
+    "safety": "Safety",
+    "certifications": "Certifications",
+    "issuer": "Issuer",
+    "level": "Level",
+    "languages": "Languages",
+    "availability": "Availability",
+    "email": "Email",
+    "phone": "Phone",
+    "sample": "sample",
+    "notReal": "Not a real number.",
+    "highlights": "Highlights"
+  },
+  "home": {
+    "heroEyebrow": "Shipwright / Certified Welder",
+    "heroTitle": "Ship welding, done to spec.",
+    "heroFact": "Hull plate, marine structural steel, and pipe welding for shipyard and marine repair.",
+    "primaryCta": "See work samples",
+    "secondaryCta": "Contact",
+    "purposeTitle": "What this site is",
+    "purposeBody": "A personal portfolio. Work samples, certifications, and contact for shipyard, marine repair, and structural steel work. Content is sample data; replace it with your own.",
+    "featuredTitle": "Selected work",
+    "featuredIntro": "Sample work samples. Replace with your real projects.",
+    "credentialsTitle": "Credentials",
+    "credentialsIntro": "Sample certifications and processes. Replace with your verified credentials.",
+    "contactTitle": "Work with Andi",
+    "contactBody": "Available for shipyard, marine repair, and structural steel projects. Replace with your real availability.",
+    "contactCta": "Get in touch"
+  },
+  "about": {
+    "title": "About",
+    "intro": "Shipwright and certified welder focused on hull, marine structural steel, and pipe.",
+    "strengthsTitle": "Strengths",
+    "valuesTitle": "Values",
+    "safetyTitle": "Safety",
+    "processTitle": "How work is done",
+    "availabilityTitle": "Availability",
+    "languagesTitle": "Languages"
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "Sample work samples across hull, marine pipe, and structural steel. Replace with your real projects.",
+    "empty": "No projects to show yet.",
+    "emptyBody": "Add projects in src/data/projects.json.",
+    "loading": "Loading projects",
+    "error": "Projects could not be loaded."
+  },
+  "project": {
+    "title": "Project",
+    "material": "Material",
+    "resultTitle": "What was done"
+  },
+  "credentials": {
+    "title": "Credentials",
+    "intro": "Sample certifications and welding processes. Replace with your verified credentials.",
+    "certsTitle": "Certifications",
+    "processesTitle": "Welding processes",
+    "safetyTitle": "Safety practice",
+    "positionsTitle": "Positions",
+    "empty": "No credentials listed.",
+    "sampleNote": "Fictional sample credentials. Not real certifications."
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Reach out for shipyard, marine repair, and structural steel welding. No form, no tracking.",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "locationLabel": "Location",
+    "availabilityLabel": "Availability",
+    "sampleNote": "Sample contact details. Not real. Replace before publishing.",
+    "emailCta": "Send email",
+    "callCta": "Call",
+    "reachTitle": "Reach",
+    "copyTitle": "Copy details",
+    "copyEmail": "Copy email",
+    "copyPhone": "Copy phone",
+    "copied": "Copied",
+    "copy": "Copy",
+    "copiedNote": "Copied to clipboard.",
+    "copyFailed": "Could not copy. Select and copy manually.",
+    "contactEmail": "Send email",
+    "contactPhone": "Call"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "That page does not exist. Try one of the pages below.",
+    "homeCta": "Go to home",
+    "projectsCta": "See projects",
+    "contactCta": "Contact"
+  },
+  "footer": {
+    "purpose": "Personal portfolio of a ship welder sharing work samples, certifications, and contact details."
+  },
+  "a11y": {
+    "skipLink": "Skip to main content",
+    "language": "Language",
+    "theme": "Theme",
+    "externalLink": "opens in a new tab"
+  }
+}

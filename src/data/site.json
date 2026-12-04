@@ -1,0 +1,76 @@
+{
+  "name": "Andi Santoso",
+  "siteName": "Andi Santoso, Ship Welder",
+  "shortName": "Andi Santoso",
+  "role": "Shipwright / Certified Welder",
+  "purpose": "Personal portfolio of Andi Santoso, a ship welder sharing work samples, certifications, and contact details.",
+  "url": "http://localhost:4173",
+  "sample": true,
+  "sampleNote": "Sample data. Andi Santoso is a fictional person for demonstration. Replace src/data and public/media with your own real information and media before publishing.",
+  "defaultLocale": "en",
+  "locales": [
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English",
+      "dir": "ltr",
+      "ogLocale": "en_US"
+    },
+    {
+      "code": "id",
+      "name": "Indonesian",
+      "nativeName": "Bahasa Indonesia",
+      "dir": "ltr",
+      "ogLocale": "id_ID"
+    }
+  ],
+  "themeColorLight": "#f4f5f3",
+  "themeColorDark": "#14171a",
+  "contact": {
+    "email": "andi.santoso@ship-welder.example",
+    "phone": "+62 812 1234 5678",
+    "phoneSample": true,
+    "phoneNote": "Sample number. Not a real phone.",
+    "location": "Surabaya, East Java, Indonesia",
+    "shipyard": "Sample shipyard context. No real vessel, employer, or company is referenced."
+  },
+  "address": {
+    "addressLocality": "Surabaya",
+    "addressRegion": "East Java",
+    "addressCountry": "ID"
+  },
+  "knowsAbout": [
+    "Shipbuilding",
+    "Shipwright work",
+    "Structural steel welding",
+    "Marine hull welding",
+    "Pipe welding",
+    "SMAW stick welding",
+    "GMAW MIG welding",
+    "FCAW flux-cored welding",
+    "GTAW TIG welding",
+    "Welding safety",
+    "Fit-up and blueprint reading"
+  ],
+  "sameAs": [],
+  "og": {
+    "image": "/og/og-default.png",
+    "imageWidth": 1200,
+    "imageHeight": 630
+  },
+  "icons": {
+    "faviconIco": "/favicon.ico",
+    "faviconSvg": "/favicon.svg",
+    "appleTouchIcon": "/icons/apple-touch-icon.png",
+    "icon192": "/icons/icon-192.png",
+    "icon512": "/icons/icon-512.png"
+  },
+  "hero": {
+    "image": "/media/hero/hero.jpg",
+    "alt": {
+      "en": "Welder wearing a helmet and gloves working on ship hull steel in a shipyard",
+      "id": "Pengelas berhelm dan sarung tangan mengelas baja lambung kapal di galangan kapal"
+    }
+  },
+  "footerYearStart": 2026
+}

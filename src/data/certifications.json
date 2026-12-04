@@ -1,0 +1,11 @@
+{
+  "sample": true,
+  "note": "Fictional sample credentials for demonstration. Not real certifications. No real issuer claim. Replace with your own verified credentials.",
+  "items": [
+    { "name": "CSWIP 3.1 Welding Inspector", "short": "CSWIP 3.1", "level": "Welding inspection", "issuer": "Sample issuer (not real)", "sample": true },
+    { "name": "AWS D1.1 Structural Welding", "short": "AWS D1.1", "level": "Structural steel welding", "issuer": "Sample issuer (not real)", "sample": true },
+    { "name": "Marine Welding, Shipbuilding", "short": "Marine Welding", "level": "Shipbuilding", "issuer": "Sample issuer (not real)", "sample": true },
+    { "name": "Hot Work / Fire Watch", "short": "Hot Work", "level": "Safety", "issuer": "Sample issuer (not real)", "sample": true },
+    { "name": "PPE and Safe Working Practice", "short": "PPE / Safe Working", "level": "Safety", "issuer": "Sample issuer (not real)", "sample": true }
+  ]
+}

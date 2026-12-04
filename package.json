@@ -1,0 +1,23 @@
+{
+  "name": "ship-welder-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency static personal portfolio for a ship welder. Indonesian + English, light + dark, SEO + GEO optimized, deploys anywhere including Vercel free tier.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "npm@11.21.3",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "preview": "node scripts/build.mjs && node scripts/serve.mjs",
+    "screenshot": "node scripts/screenshot.mjs",
+    "audit": "npm audit --audit-level=high",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "test": "node scripts/build.mjs && node --test"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

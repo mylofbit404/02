@@ -1,0 +1,167 @@
+{
+  "locale": "id",
+  "htmlLang": "id",
+  "meta": {
+    "home": {
+      "title": "Andi Santoso, Tukang Las Kapal",
+      "description": "Portofolio pribadi Andi Santoso, tukang las kapal. Contoh karya pada lambung, baja struktur kelautan, dan pipa; sertifikasi; keselamatan; kontak. Bahasa Indonesia dan Inggris."
+    },
+    "about": {
+      "title": "Tentang",
+      "description": "Tentang Andi Santoso, shipwright dan pengelas bersertifikat: latar belakang, nilai, keselamatan, proses, dan ketersediaan untuk galangan kapal dan perbaikan kelautan."
+    },
+    "projects": {
+      "title": "Proyek",
+      "description": "Contoh karya: pembaruan pelat lambung, spool pipa kelautan, baja struktur bulkhead, pasangan blok lambung, dan pengelasan flens pipa kelautan. Data contoh."
+    },
+    "project": {
+      "title": "Proyek",
+      "description": "Detail proyek: peran, ruang lingkup, material, proses pengelasan, dan hasil."
+    },
+    "credentials": {
+      "title": "Sertifikasi",
+      "description": "Sertifikasi, proses pengelasan, material, posisi, peralatan, dan keselamatan. Data contoh, ganti dengan sertifikasi Anda yang terverifikasi."
+    },
+    "contact": {
+      "title": "Kontak",
+      "description": "Hubungi Andi Santoso, tukang las kapal. Email, telepon, lokasi, ketersediaan. Tanpa formulir, tanpa pelacakan. Data contoh."
+    },
+    "notFound": {
+      "title": "Halaman tidak ditemukan",
+      "description": "Halaman yang Anda minta tidak ada."
+    }
+  },
+  "nav": {
+    "skipToContent": "Lewati ke konten",
+    "home": "Beranda",
+    "about": "Tentang",
+    "projects": "Proyek",
+    "credentials": "Sertifikasi",
+    "contact": "Kontak",
+    "mainNavigation": "Navigasi utama",
+    "language": "Bahasa",
+    "languageLabel": "Pilih bahasa",
+    "theme": "Tema",
+    "themeLight": "Terang",
+    "themeDark": "Gelap",
+    "toggleTheme": "Beralih antara tema terang dan gelap",
+    "menu": "Menu",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "backToProjects": "Kembali ke proyek",
+    "viewProject": "Lihat proyek",
+    "current": "Halaman saat ini"
+  },
+  "common": {
+    "sampleBadge": "Data contoh",
+    "readMore": "Baca selengkapnya",
+    "and": "dan",
+    "year": "Tahun",
+    "role": "Peran",
+    "scope": "Ruang lingkup",
+    "material": "Material",
+    "process": "Proses pengelasan",
+    "positions": "Posisi",
+    "location": "Lokasi",
+    "processes": "Proses pengelasan",
+    "materials": "Material",
+    "equipment": "Peralatan",
+    "safety": "Keselamatan",
+    "certifications": "Sertifikasi",
+    "issuer": "Penerbit",
+    "level": "Tingkat",
+    "languages": "Bahasa",
+    "availability": "Ketersediaan",
+    "email": "Email",
+    "phone": "Telepon",
+    "sample": "contoh",
+    "notReal": "Bukan nomor nyata.",
+    "highlights": "Sorotan"
+  },
+  "home": {
+    "heroEyebrow": "Shipwright / Pengelas Bersertifikat",
+    "heroTitle": "Pengelasan kapal, sesuai spesifikasi.",
+    "heroFact": "Pengelasan pelat lambung, baja struktur kelautan, dan pipa untuk galangan kapal dan perbaikan kelautan.",
+    "primaryCta": "Lihat contoh karya",
+    "secondaryCta": "Kontak",
+    "purposeTitle": "Tentang situs ini",
+    "purposeBody": "Portofolio pribadi. Contoh karya, sertifikasi, dan kontak untuk pekerjaan galangan kapal, perbaikan kelautan, dan baja struktur. Konten berupa data contoh; ganti dengan milik Anda.",
+    "featuredTitle": "Karya pilihan",
+    "featuredIntro": "Contoh karya. Ganti dengan proyek nyata Anda.",
+    "credentialsTitle": "Sertifikasi",
+    "credentialsIntro": "Sertifikasi dan proses contoh. Ganti dengan sertifikasi Anda yang terverifikasi.",
+    "contactTitle": "Bekerja dengan Andi",
+    "contactBody": "Tersedia untuk proyek galangan kapal, perbaikan kelautan, dan baja struktur. Ganti dengan ketersediaan nyata Anda.",
+    "contactCta": "Hubungi"
+  },
+  "about": {
+    "title": "Tentang",
+    "intro": "Shipwright dan pengelas bersertifikat yang fokus pada lambung, baja struktur kelautan, dan pipa.",
+    "strengthsTitle": "Kekuatan",
+    "valuesTitle": "Nilai",
+    "safetyTitle": "Keselamatan",
+    "processTitle": "Cara kerja",
+    "availabilityTitle": "Ketersediaan",
+    "languagesTitle": "Bahasa"
+  },
+  "projects": {
+    "title": "Proyek",
+    "intro": "Contoh karya pada lambung, pipa kelautan, dan baja struktur. Ganti dengan proyek nyata Anda.",
+    "empty": "Belum ada proyek.",
+    "emptyBody": "Tambahkan proyek di src/data/projects.json.",
+    "loading": "Memuat proyek",
+    "error": "Proyek tidak dapat dimuat."
+  },
+  "project": {
+    "title": "Proyek",
+    "material": "Material",
+    "resultTitle": "Yang dikerjakan"
+  },
+  "credentials": {
+    "title": "Sertifikasi",
+    "intro": "Sertifikasi dan proses pengelasan contoh. Ganti dengan sertifikasi Anda yang terverifikasi.",
+    "certsTitle": "Sertifikasi",
+    "processesTitle": "Proses pengelasan",
+    "safetyTitle": "Praktik keselamatan",
+    "positionsTitle": "Posisi",
+    "empty": "Tidak ada sertifikasi.",
+    "sampleNote": "Sertifikasi contoh fiktif. Bukan sertifikasi nyata."
+  },
+  "contact": {
+    "title": "Kontak",
+    "intro": "Hubungi untuk pengelasan galangan kapal, perbaikan kelautan, dan baja struktur. Tanpa formulir, tanpa pelacakan.",
+    "emailLabel": "Email",
+    "phoneLabel": "Telepon",
+    "locationLabel": "Lokasi",
+    "availabilityLabel": "Ketersediaan",
+    "sampleNote": "Detail kontak contoh. Bukan nyata. Ganti sebelum menerbitkan.",
+    "emailCta": "Kirim email",
+    "callCta": "Telepon",
+    "reachTitle": "Hubungi",
+    "copyTitle": "Salin detail",
+    "copyEmail": "Salin email",
+    "copyPhone": "Salin telepon",
+    "copied": "Disalin",
+    "copy": "Salin",
+    "copiedNote": "Disalin ke papan klip.",
+    "copyFailed": "Tidak dapat menyalin. Pilih dan salin manual.",
+    "contactEmail": "Kirim email",
+    "contactPhone": "Telepon"
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "body": "Halaman itu tidak ada. Coba salah satu halaman di bawah.",
+    "homeCta": "Ke beranda",
+    "projectsCta": "Lihat proyek",
+    "contactCta": "Kontak"
+  },
+  "footer": {
+    "purpose": "Portofolio pribadi tukang las kapal yang berbagi contoh karya, sertifikasi, dan detail kontak."
+  },
+  "a11y": {
+    "skipLink": "Lewati ke konten utama",
+    "language": "Bahasa",
+    "theme": "Tema",
+    "externalLink": "buka di tab baru"
+  }
+}

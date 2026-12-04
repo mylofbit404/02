@@ -1,0 +1,13 @@
+{
+  "sample": true,
+  "processes": [
+    { "code": "SMAW", "name": "Shielded Metal Arc Welding", "nameId": "Shielded Metal Arc Welding (Las Elektroda Terlindung)", "note": "Stick welding; hull and structural; works in poor access and outdoors." },
+    { "code": "GMAW", "name": "Gas Metal Arc Welding", "nameId": "Gas Metal Arc Welding (MIG)", "note": "MIG; higher deposition; structural steel and hull." },
+    { "code": "FCAW", "name": "Flux-Cored Arc Welding", "nameId": "Flux-Cored Arc Welding", "note": "Flux-cored; out-of-position and productive on thick plate." },
+    { "code": "GTAW", "name": "Gas Tungsten Arc Welding", "nameId": "Gas Tungsten Arc Welding (TIG)", "note": "TIG; clean roots and precise pipe and sheet joints." }
+  ],
+  "materials": ["Ship hull steel", "Carbon steel", "Structural steel", "Carbon steel pipe", "Stainless steel", "Cast iron", "Baja lambung kapal", "Baja karbon", "Baja struktur", "Pipa baja karbon"],
+  "positions": ["1G", "2G", "3G", "4G", "5G", "6G", "1F", "2F", "3F", "4F"],
+  "equipment": ["Stick (SMAW) sets", "MIG (GMAW) sets", "Flux-cored (FCAW) sets", "TIG (GTAW) sets", "Grinders", "Wire brushes", "Fit-up tools, clamps, magnets", "PPE", "Fume extraction"],
+  "safety": ["Hot-work permit", "Fire watch", "PPE", "Fume control", "Isolation", "Housekeeping"]
+}

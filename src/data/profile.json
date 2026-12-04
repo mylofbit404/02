@@ -1,0 +1,51 @@
+{
+  "sample": true,
+  "name": "Andi Santoso",
+  "role": "Shipwright / Certified Welder",
+  "tagline": "Certified ship welder for hull, structural steel, and marine pipe on shipyards and marine repair.",
+  "bio": [
+    "Andi Santoso is a shipwright and certified welder working on ship hull plate, marine structural steel, and pipe on shipyard and marine repair work. The focus is fit-up, clean joints, and welds that hold up to class and workshop inspection.",
+    "Andi reads fabrication drawings, sets up joints, picks the right welding process for the material and position, and finishes to the profile the inspector expects. Safety, housekeeping, and repeatable method are part of the work, not an add-on."
+  ],
+  "location": "Surabaya, East Java, Indonesia",
+  "workLocation": "Shipyard and marine repair, on site",
+  "availability": "Open to shipyard, marine repair, and structural steel projects. Replace with your real availability.",
+  "languages": [
+    "Indonesian",
+    "English"
+  ],
+  "processes": [
+    "SMAW",
+    "GMAW",
+    "FCAW",
+    "GTAW"
+  ],
+  "strengths": [
+    "Reads and works from shipyard fabrication drawings and welding symbols",
+    "Fit-up, tacking, joint preparation, and pre-heat where required",
+    "Hull plate, bulkhead, deck, and marine structural steel",
+    "Pipe and pipe-spool welding for marine systems",
+    "Housekeeping, fume control, and safe working on site",
+    "Self-check against workshop and class inspection"
+  ],
+  "values": [
+    "Safe: no shortcut that risks people or the weld",
+    "Honest: report what was welded and inspected, no inflated claims",
+    "Tidy: clean joints, clean area, repeatable method",
+    "Reliable: show up ready, finish to spec"
+  ],
+  "safety": [
+    "Uses approved PPE: helmet, gloves, leathers, eye protection, hearing protection, breathing protection where fumes require it",
+    "Follows hot-work permit, fire-watch, and isolation practice",
+    "Checks joint preparation and fit-up before welding",
+    "Keeps the work area clean and free of trip and fire hazards"
+  ],
+  "process": [
+    "Read the drawing and welding symbols; confirm joint detail and material.",
+    "Prepare and fit-up the joint; tack in sequence; check alignment and gaps.",
+    "Select process, consumable, and parameters for material, thickness, and position.",
+    "Weld in sequence; control heat input; interpass and pre-heat where required.",
+    "Clean slag/spatter; inspect profile, size, and penetration; rework as needed.",
+    "Hand over clean; record what was done for inspection."
+  ]
+}

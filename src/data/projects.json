@@ -1,0 +1,127 @@
+[
+  {
+    "sample": true,
+    "slug": "hull-plate-butt-weld-renewal",
+    "order": 1,
+    "title": { "en": "Hull Plate Butt Weld Renewal", "id": "Pembaruan Sambungan Butt Pelat Lambung" },
+    "summary": { "en": "Renewal of a hull-plate butt seam on ship steel, fit-up checked and welded to profile for inspection.", "id": "Pembaruan sambungan butt pelat lambung pada baja kapal, pasangan diperiksa dan dilas sesuai profil untuk inspeksi." },
+    "role": { "en": "Fit-up and welding", "id": "Pasangan dan pengelasan" },
+    "scope": { "en": "Prepare and renew a hull-plate butt joint; control gap and alignment; weld to required profile.", "id": "Menyiapkan dan memperbarui sambungan butt pelat lambung; mengontrol celah dan kesejajaran; mengelas sesuai profil." },
+    "material": "Ship hull steel",
+    "materialId": "Baja lambung kapal",
+    "processes": ["SMAW", "GMAW"],
+    "positions": ["1G", "2G"],
+    "location": { "en": "Shipyard (sample, no real vessel)", "id": "Galangan kapal (contoh, bukan kapal nyata)" },
+    "year": 2025,
+    "hero": "/media/projects/01-hull-weld.jpg",
+    "alt": { "en": "Close view of a weld bead along a hull-plate butt seam on ship steel", "id": "Pandangan dekat pada bead las di sambungan butt pelat lambung pada baja kapal" },
+    "body": {
+      "en": "A hull-plate butt seam needed renewal. The joint was opened to sound steel, edges prepared, alignment and root gap checked, and the seam welded in sequence to a clean profile matching the surrounding plate. Slag and spatter were removed and the weld inspected before handover.",
+      "id": "Sambungan butt pelat lambung perlu diperbarui. Sambungan dibuka sampai baja sehat, tepi disiapkan, kesejajaran dan celah akar diperiksa, dan sambungan dilas berurutan menjadi profil bersih sesuai pelat di sekitarnya. Slag dan spatter dibersihkan dan las diperiksa sebelum serah terima."
+    },
+    "highlights": {
+      "en": ["Joint preparation and fit-up", "Root and cap control", "Profile match to adjacent plate", "Clean-up and inspection"],
+      "id": ["Penyiapan dan pasangan sambungan", "Kontrol akar dan cap", "Profil sesuai pelat tetangga", "Pembersihan dan inspeksi"]
+    }
+  },
+  {
+    "sample": true,
+    "slug": "marine-pipe-spool-welding",
+    "order": 2,
+    "title": { "en": "Marine Pipe Spool Welding", "id": "Pengelasan Spool Pipa Kelautan" },
+    "summary": { "en": "Pipe-spool welding for a marine system; fit-up, root, fill, and cap for inspection.", "id": "Pengelasan spool pipa untuk sistem kelautan; pasangan, akar, pengisi, dan cap untuk inspeksi." },
+    "role": { "en": "Pipe welding", "id": "Pengelasan pipa" },
+    "scope": { "en": "Weld pipe spools; control alignment and gap; complete root, fill, and cap passes.", "id": "Mengelas spool pipa; mengontrol kesejajaran dan celah; menyelesaikan akar, pengisi, dan cap." },
+    "material": "Carbon steel pipe",
+    "materialId": "Pipa baja karbon",
+    "processes": ["SMAW", "GTAW", "GMAW"],
+    "positions": ["1G", "2G", "5G", "6G"],
+    "location": { "en": "Shipyard pipe shop (sample)", "id": "Bengkel pipa galangan kapal (contoh)" },
+    "year": 2025,
+    "hero": "/media/projects/02-pipe-weld.jpg",
+    "alt": { "en": "Welder working on a pipe joint in a shipyard pipe shop", "id": "Pengelas mengerjakan sambungan pipa di bengkel pipa galangan kapal" },
+    "body": {
+      "en": "Pipe spools for a marine system were fitted and welded. Alignment and gap were controlled, root pass completed and inspected, then fill and cap to a clean profile. The joint was cleaned of slag and spatter and checked for size and penetration.",
+      "id": "Spool pipa untuk sistem kelautan dipasang dan dilas. Kesejajaran dan celah dikontrol, akar selesai dan diperiksa, lalu pengisi dan cap menjadi profil bersih. Sambungan dibersihkan dari slag dan spatter serta diperiksa ukuran dan penetrasinya."
+    },
+    "highlights": {
+      "en": ["Pipe fit-up and alignment", "Root, fill, cap passes", "Position welding", "Clean-up and inspection"],
+      "id": ["Pasangan dan kesejajaran pipa", "Akar, pengisi, cap", "Pengelasan posisi", "Pembersihan dan inspeksi"]
+    }
+  },
+  {
+    "sample": true,
+    "slug": "bulkhead-structural-steel-assembly",
+    "order": 3,
+    "title": { "en": "Bulkhead Structural Steel Assembly", "id": "Perakitan Baja Struktur Bulkhead" },
+    "summary": { "en": "Bulkhead and structural steel assembly; tacking in sequence and welding frames to alignment.", "id": "Perakitan bulkhead dan baja struktur; mengekang berurutan dan mengelas rangka ke kesejajaran." },
+    "role": { "en": "Structural steel fit-up and welding", "id": "Pasangan dan pengelasan baja struktur" },
+    "scope": { "en": "Assemble bulkhead frames; tack in sequence; weld to keep alignment and square.", "id": "Merakit rangka bulkhead; mengekang berurutan; mengelas menjaga kesejajaran dan kotak." },
+    "material": "Structural steel",
+    "materialId": "Baja struktur",
+    "processes": ["SMAW", "FCAW"],
+    "positions": ["1F", "2F", "3F"],
+    "location": { "en": "Shipyard assembly (sample)", "id": "Perakitan galangan kapal (contoh)" },
+    "year": 2024,
+    "hero": "/media/projects/03-structural-steel.jpg",
+    "alt": { "en": "Structural steel bulkhead frame being assembled and tacked in a shipyard", "id": "Rangka bulkhead baja struktur sedang dirakit dan dikencangkan di galangan kapal" },
+    "body": {
+      "en": "A bulkhead was assembled from structural steel. Frames were fitted, tacked in sequence to keep square, then welded to maintain alignment and a clean joint. The area was kept clear and the work checked against the drawing.",
+      "id": "Bulkhead dirakit dari baja struktur. Rangka dipasang, dikencangkan berurutan agar kotak, lalu dilas menjaga kesejajaran dan sambungan bersih. Area dijaga bersih dan pekerjaan diperiksa terhadap gambar."
+    },
+    "highlights": {
+      "en": ["Sequential tacking", "Keep square and alignment", "Clean joints", "Drawing check"],
+      "id": ["Pengekangan berurutan", "Jaga kotak dan kesejajaran", "Sambungan bersih", "Pemeriksaan gambar"]
+    }
+  },
+  {
+    "sample": true,
+    "slug": "shipyard-hull-block-fitup",
+    "order": 4,
+    "title": { "en": "Shipyard Hull Block Fit-Up", "id": "Pasangan Blok Lambung Galangan Kapal" },
+    "summary": { "en": "Hull block fit-up; tacking panels and plates to line, level, and square before welding.", "id": "Pasangan blok lambung; mengekang panel dan pelat ke garis, level, dan kotak sebelum mengelas." },
+    "role": { "en": "Fit-up", "id": "Pasangan" },
+    "scope": { "en": "Fit hull panels and plates; tack in sequence; check line, level, and square.", "id": "Memasang panel dan pelat lambung; mengekang berurutan; memeriksa garis, level, dan kotak." },
+    "material": "Ship hull steel",
+    "materialId": "Baja lambung kapal",
+    "processes": ["SMAW", "GMAW"],
+    "positions": ["1G", "2G"],
+    "location": { "en": "Shipyard block assembly (sample)", "id": "Perakitan blok galangan kapal (contoh)" },
+    "year": 2024,
+    "hero": "/media/projects/04-shipyard-assembly.jpg",
+    "alt": { "en": "Hull block being assembled and tacked in a shipyard", "id": "Blok lambung sedang dirakit dan dikencangkan di galangan kapal" },
+    "body": {
+      "en": "A hull block was fitted from panels and plate. Components were laid out, tacked in sequence, and checked for line, level, and square before welding. Fit-up accuracy keeps the weld sizes and the finished block within tolerance.",
+      "id": "Blok lambung dipasang dari panel dan pelat. Komponen diletakkan, dikencangkan berurutan, dan diperiksa garis, level, dan kotak sebelum mengelas. Ketepatan pasangan menjaga ukuran las dan blok selesai dalam toleransi."
+    },
+    "highlights": {
+      "en": ["Layout and sequential tacking", "Line, level, square checks", "Panel-to-plate match", "Prepared for welding"],
+      "id": ["Tata letak dan pengekangan berurutan", "Periksa garis, level, kotak", "Panel ke pelat sesuai", "Siap mengelas"]
+    }
+  },
+  {
+    "sample": true,
+    "slug": "marine-pipe-flange-welding",
+    "order": 5,
+    "title": { "en": "Marine Pipe Flange Welding", "id": "Pengelasan Flens Pipa Kelautan" },
+    "summary": { "en": "Flange welding on marine pipe; square fit-up and clean root and cap for a leak-free, inspectable joint.", "id": "Pengelasan flens pada pipa kelautan; pasangan kotak dan akar/cap bersih untuk sambungan kedap dan dapat diperiksa." },
+    "role": { "en": "Flange welding", "id": "Pengelasan flens" },
+    "scope": { "en": "Fit and weld pipe flanges square; control gap; complete root and cap.", "id": "Memasang dan mengelas flens pipa kotak; mengontrol celah; menyelesaikan akar dan cap." },
+    "material": "Carbon steel pipe and flange",
+    "materialId": "Pipa dan flens baja karbon",
+    "processes": ["GTAW", "SMAW"],
+    "positions": ["2G", "5G", "6G"],
+    "location": { "en": "Marine pipework (sample)", "id": "Pipa kelautan (contoh)" },
+    "year": 2025,
+    "hero": "/media/projects/05-marine-pipe-flange.jpg",
+    "alt": { "en": "Flange on a marine pipe being welded with clean fit-up", "id": "Flens pada pipa kelautan sedang dilas dengan pasangan bersih" },
+    "body": {
+      "en": "A flange on marine pipe was fitted square and welded. Gap and alignment were controlled, root and cap completed to a clean profile, and the joint cleaned and inspected for size and penetration so it is sound and easy to check.",
+      "id": "Flens pada pipa kelautan dipasang kotak dan dilas. Celah dan kesejajaran dikontrol, akar dan cap diselesaikan menjadi profil bersih, sambungan dibersihkan dan diperiksa ukuran dan penetrasinya agar sehat dan mudah diperiksa."
+    },
+    "highlights": {
+      "en": ["Square flange fit-up", "Controlled gap", "Root and cap", "Clean inspectable joint"],
+      "id": ["Pasangan flens kotak", "Celah terkontrol", "Akar dan cap", "Sambungan bersih dan dapat diperiksa"]
+    }
+  }
+]
